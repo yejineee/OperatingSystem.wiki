@@ -15,3 +15,5 @@
 - fix : 버그 수정
 
 - refactor : 리팩토링
+
+- chore: 세팅 변경
